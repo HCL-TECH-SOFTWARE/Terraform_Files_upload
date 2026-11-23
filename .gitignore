@@ -1,0 +1,77 @@
+# ==============================================================================
+# Terraform GitIgnore (Production Workspace)
+# ==============================================================================
+plan.bat
+plan-prod.bat
+destroy.bat
+
+# Local .terraform directories and cached plugins
+**/.terraform/*
+.terraform/
+module_*/
+
+# State files and backups
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+**/tfplan
+**/tfplan.*
+**/plan.json
+
+
+# Ignore override files
+*.tfoverride
+
+# Ignore variables files
+*.auto.tfvars
+*.tfvars.local
+
+# Plan binary files
+*.tfplan
+*.plan
+tfplan*
+
+# Sensitive variable definition files
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+!example.tfvars
+
+# Override files containing local overrides
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI configuration and crash logs
+.terraformrc
+terraform.rc
+crash.log
+crash.*.log
+
+# Terraform state lock info
+.terraform.tfstate.lock.info
+
+# Kubernetes / Cluster credentials & Keys
+kubeconfig
+*kubeconfig*
+*.pem
+*.key
+*.pub
+id_rsa*
+**/*credentials*.json
+**/*service-account*.json
+**/gcp-credentials.json
+**/*sa-key*.json
+**/*-key.json
+i-binder-*.json
+*.p12
+*.pfx
+
+# Operating System & Editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+*.swp
+*~
