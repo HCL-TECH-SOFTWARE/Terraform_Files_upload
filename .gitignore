@@ -43,6 +43,9 @@ override.tf.json
 *_override.tf
 *_override.tf.json
 
+# Visual Studio generated files
+.vs/
+
 # CLI configuration and crash logs
 .terraformrc
 terraform.rc
